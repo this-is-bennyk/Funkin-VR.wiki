@@ -7,8 +7,8 @@ Unlike engines like Unity or Unreal, Godot is a complete package without needing
 
 ## Setting Up The Project
 There are three ways to set up the code:  
-* Clone with git in a terminal with cd your-directory (or opening File Explorer in the place where you want the project to be and type "cmd" in the bar at the top) and git https://github.com/this-is-bennyk/Funkin-VR (Haven't tested this)  
-* Clone with GitHub Desktop with the big green "Code" button (Haven't tested this)  
+* Clone with git in a terminal with cd your-directory (or opening File Explorer in the place where you want the project to be and type "cmd" in the bar at the top) and git https://github.com/this-is-bennyk/Funkin-VR  
+* Clone with GitHub Desktop with the big green "Code" button  
 * Download the ZIP with the big green "Code" button  
   
 Then open Godot and press the "Import" button. Navigate to where the project's folder is and select the project.godot file, and press "Import & Edit".
