@@ -1,4 +1,3 @@
-# Set-Up
 Here's the guide to getting the FNFVR code up and running.  
   
 ## Setting Up Godot
