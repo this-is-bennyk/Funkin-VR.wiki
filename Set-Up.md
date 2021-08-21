@@ -1,11 +1,11 @@
 Here's the guide to getting the FNFVR code up and running.  
   
-# Setting Up Godot
+## Setting Up Godot
 Download Godot from [here](https://godotengine.org/download) and get the standard 64-bit version.  
 Extract the ZIP anywhere you'd like. To run Godot, double click the executable.  
 Unlike engines like Unity or Unreal, Godot is a complete package without needing to install anything, and the latest version is almost always the best version to use.  
 
-# Setting Up The Project
+## Setting Up The Project
 There are three ways to set up the code:  
 * Clone with git in a terminal with cd your-directory (or opening File Explorer in the place where you want the project to be and type "cmd" in the bar at the top) and git https://github.com/this-is-bennyk/Funkin-VR  
 * Clone with GitHub Desktop with the big green "Code" button  
